@@ -1,0 +1,3 @@
+钢琴采样来自 VSCO 2 Community Edition 的 Upright Nr1(Versilian Studios),CC0 1.0,可以自由使用。
+https://github.com/sgossner/VSCO-2-CE
+只选了中等力度的九个音,截短、转格式;文件名是 MIDI 音高。
